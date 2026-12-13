@@ -1,0 +1,22 @@
+{
+  "destination": "WellyngtonMolinari/Unity-Games",
+  "visibility": "private",
+  "source_repositories": [
+    "UnityProjects",
+    "GOW",
+    "Snow-Boarder",
+    "Vampire-Survival",
+    "SnakeGame",
+    "TPShooter",
+    "3DHoleMobGame",
+    "MultiplayerTest",
+    "RunnerTest",
+    "Character-Animation",
+    "KitchenCaos",
+    "MarchingSquares",
+    "SpaceSurvivors",
+    "space-shooter"
+  ],
+  "source_repositories_not_found_or_unavailable": [],
+  "history": "git subtree import without --squash"
+}
