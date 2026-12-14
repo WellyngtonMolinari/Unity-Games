@@ -1,50 +1,34 @@
-# Unity Games - Project Catalog
+# Unity Games — Catálogo de Projetos
 
-Complete index of projects maintained in this repository.
+Repositório privado que reúne jogos, protótipos e experimentos desenvolvidos com Unity e C#.
 
-## Projects
+## Projetos com descrição ou demonstração identificada
 
-| Project | Description | Location |
+| Projeto | Descrição | Estágio / observações |
 |---|---|---|
-| 3DHoleMobGame | 3D game project | [Open](projects/3DHoleMobGame/) |
-| Character-Animation | Character animation project | [Open](projects/Character-Animation/) |
-| Delivery-Driver | 2D delivery driving game | [Open](projects/Delivery-Driver/) |
-| GOW | Game project with HTML entry point | [Open](projects/GOW/) |
-| KitchenCaos | Game project | [Open](projects/KitchenCaos/) |
-| MarchingSquares | Marching Squares project | [Open](projects/MarchingSquares/) |
-| MultiplayerTest | Multiplayer experiment | [Open](projects/MultiplayerTest/) |
-| Project1 | Hello World Unity project | [Open](projects/Project1/) |
-| RunnerTest | Runner game experiment | [Open](projects/RunnerTest/) |
-| SnakeGame | Snake game project | [Open](projects/SnakeGame/) |
-| Snow-Boarder | Snowboarding game project | [Open](projects/Snow-Boarder/) |
-| SpaceSurvivors | Space survival game project | [Open](projects/SpaceSurvivors/) |
-| TPShooter | Third-person shooter project | [Open](projects/TPShooter/) |
-| UnityProjects | Unity projects collection | [Open](projects/UnityProjects/) |
-| Vampire-Survival | Vampire survival game project | [Open](projects/Vampire-Survival/) |
-| space-shooter | Space shooter game project | [Open](projects/space-shooter/) |
+| **Delivery-Driver** | Jogo 2D de entregas com direção, coleta de pacotes, entregas a clientes, colisões, boosts e zonas de reparo. | **Protótipo jogável documentado**; Unity 2021.3.16f1. |
+| **Snow-Boarder** | Jogo de snowboard desenvolvido com Unity. | **Demonstração disponível**: [abrir jogo](https://simmer.io/@Wellyngton/snowboarder). |
+| **KitchenCaos** | Projeto Unity com Assets, Packages e ProjectSettings. | Protótipo; README ainda sem descrição funcional. |
+| **SnakeGame** | Projeto Unity com estrutura de Assets, Packages e ProjectSettings. | Experimento; validar gameplay e versão. |
+| **SpaceSurvivors** | Projeto Unity com estrutura de Assets, Packages e ProjectSettings. | Protótipo; validar gameplay e versão. |
+| **Vampire-Survival** | Projeto Unity com estrutura de Assets, Packages e ProjectSettings. | Protótipo; validar gameplay e versão. |
+| **TPShooter** | Projeto Unity com estrutura de Assets, Packages e ProjectSettings. | Protótipo; validar gameplay e versão. |
+| **3DHoleMobGame** | Projeto de jogo 3D. | Protótipo; validar gameplay e versão. |
+| **GOW** | Projeto de jogo com ponto de entrada HTML no diretório. | Experimento; verificar build e origem do conteúdo. |
+| **Character-Animation** | Experimento de animação de personagem. | Estudo técnico. |
+| **MarchingSquares** | Experimento com algoritmo/técnica Marching Squares. | Estudo técnico. |
+| **MultiplayerTest** | Experimento de funcionalidades multiplayer. | Estudo técnico. |
+| **Project1** | Projeto inicial Unity/C# com mensagem Hello World no console. | Exercício introdutório. |
+| **RunnerTest** | Experimento de jogo no estilo runner. | Estudo técnico. |
+| **space-shooter** | Projeto de jogo no estilo space shooter. | Protótipo; validar gameplay e versão. |
+| **UnityProjects** | Coleção de projetos Unity. | Arquivo/coleção; revisar para evitar duplicidades. |
 
-## Featured Project Details
-
-### Delivery-Driver
-
-A 2D delivery game featuring vehicle movement,
-package collection, customer deliveries, speed boosts,
-and repair zones.
-
-### Project1
-
-A basic Unity and C# learning project demonstrating
-a Hello World message in the Unity console.
-
-## Technology
+## Tecnologias
 
 - Unity
 - C#
 - Git
 
-## Notes
+## Critério de classificação
 
-Projects may have different development stages
-and Unity versions.
-
-Use Unity Editor to open projects when required.
+A existência de Assets, Packages e ProjectSettings confirma a estrutura de um projeto Unity, mas não comprova que o jogo esteja concluído ou testado. Apenas projetos com descrição ou demonstração identificada recebem destaque como protótipo jogável ou demo; os demais permanecem como estudos até validação no Unity Editor.
