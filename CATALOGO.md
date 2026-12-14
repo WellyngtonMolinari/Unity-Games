@@ -6,7 +6,7 @@ Repositório privado que reúne jogos, protótipos e experimentos desenvolvidos 
 
 | Projeto | Descrição | Estágio / observações |
 |---|---|---|
-| **Delivery-Driver** | Jogo 2D de entregas com direção, coleta de pacotes, entregas a clientes, colisões, boosts e zonas de reparo. | **Protótipo jogável documentado**; Unity 2021.3.16f1. |
+| **Delivery-Driver** | Jogo 2D de entregas com direção, coleta de pacotes, entregas a clientes, colisões, boosts e zonas de reparo. | **Protótipo com mecânicas documentadas**; Unity 2021.3.16f1. O estado executável não foi validado nesta revisão. |
 | **Snow-Boarder** | Jogo de snowboard desenvolvido com Unity. | **Demonstração disponível**: [abrir jogo](https://simmer.io/@Wellyngton/snowboarder). |
 | **KitchenCaos** | Projeto Unity com Assets, Packages e ProjectSettings. | Protótipo; README ainda sem descrição funcional. |
 | **SnakeGame** | Projeto Unity com estrutura de Assets, Packages e ProjectSettings. | Experimento; validar gameplay e versão. |
