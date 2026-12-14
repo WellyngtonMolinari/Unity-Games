@@ -1,6 +1,6 @@
 # Unity Games — Catálogo de Projetos
 
-Repositório privado que reúne jogos, protótipos e experimentos desenvolvidos com Unity e C#.
+Repositório público que reúne jogos, protótipos e experimentos desenvolvidos com Unity e C#.
 
 ## Projetos com descrição ou demonstração identificada
 
