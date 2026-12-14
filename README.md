@@ -87,7 +87,7 @@ Projects containing an `index.html` file may have web entry points, but browser 
 
 ## Repository Visibility
 
-This repository is configured as private. Review its visibility separately before any public release.
+This repository is public and consolidates the Unity game projects listed below.
 
 ---
 
